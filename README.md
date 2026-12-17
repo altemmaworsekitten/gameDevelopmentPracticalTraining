@@ -8,8 +8,8 @@ status live in the project repositories.
 
 | Project | Engine | What it is | Repository | License |
 | --- | --- | --- | --- | --- |
-| **timmy.demo** | Godot 4.8 (.NET, C#) | - | github.com/altemmaworsekitten/timmy.demo | see repository |
-| **eyesore.demo** | Unreal Engine 5.8 (C++, Paper2D) | - | github.com/altemmaworsekitten/eyesore.demo | code MIT · art CC BY 4.0 |
+| **timmy.demo** | Godot 4.8 (.NET, C#) | - | (jump in>)[github.com/altemmaworsekitten/timmy.demo] | see repository |
+| **eyesore.demo** | Unreal Engine 5.8 (C++, Paper2D) | - | (jump in>)[github.com/altemmaworsekitten/eyesore.demo] | code MIT · art CC BY 4.0 |
 
 ## Licensing
 
