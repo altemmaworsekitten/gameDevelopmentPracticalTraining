@@ -8,8 +8,8 @@ status live in the project repositories.
 
 | Project | Engine | What it is | Repository | License |
 | --- | --- | --- | --- | --- |
-| **timmy.demo** | Godot 4.8 (.NET, C#) | - | (jump in>)[github.com/altemmaworsekitten/timmy.demo] | see repository |
-| **eyesore.demo** | Unreal Engine 5.8 (C++, Paper2D) | - | (jump in>)[github.com/altemmaworsekitten/eyesore.demo] | code MIT · art CC BY 4.0 |
+| **timmy.demo** | Godot 4.8 (.NET, C#) | 2D platformer about Тимми: movement, animations, camera, chests, spikes, patrolling guard, pickups, HUD, menu | [github.com/altemmaworsekitten/timmy.demo](https://github.com/altemmaworsekitten/timmy.demo) | code MIT · art CC BY 4.0 |
+| **eyesore.demo** | Unreal Engine 5.8 (C++, Paper2D) | Katana Zero-style action: Матоко, a deranged android with a katana, runs out of the simulation — katana run, pseudo-3D race, DDR dance battle, boss | [github.com/altemmaworsekitten/eyesore.demo](https://github.com/altemmaworsekitten/eyesore.demo) | code MIT · art CC BY 4.0 |
 
 ## Licensing
 
