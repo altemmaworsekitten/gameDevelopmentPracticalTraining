@@ -8,8 +8,9 @@ status live in the project repositories.
 
 | Project | Engine | What it is | Repository | License |
 | --- | --- | --- | --- | --- |
-| **timmy.demo** | Godot 4.8 (.NET, C#) | - | [timmy.demo](https://github.com/altemmaworsekitten/timmy.demo) | code MIT · art CC BY 4.0 |
-| **eyesore.demo** | Unreal Engine 5.8 (C++, Paper2D) | - | [eyesore.demo](https://github.com/altemmaworsekitten/eyesore.demo) | code MIT · art CC BY 4.0 |
+| **timmy.demo** | Godot 4.8 (.NET, C#) | 2D dungeon prototype: tile-map world with physics, enemies, pickups, HUD and a menu-driven game loop. | [timmy.demo](https://github.com/altemmaworsekitten/timmy.demo) | code MIT · art CC BY 4.0 |
+| **eyesore.demo** | Unreal Engine 5.8 (C++, Paper2D) | Cyberpunk metro action demo: animated menu, three enemy waves, katana, dash and a final sequence. | [eyesore.demo](https://github.com/altemmaworsekitten/eyesore.demo) | code MIT · art CC BY 4.0 |
+| **neo.demo** | LibGDX 1.14 (Kotlin, JVM) | Cross-platform 2D platformer prototype: Box2D physics, TexturePacker atlas, Scene2D HUD, runnable JAR and Construo packages. | [neo.demo](https://github.com/altemmaworsekitten/neo.demo) | code MIT · art CC BY 4.0 |
 
 ## Licensing
 
@@ -22,4 +23,5 @@ repositories.
 
 - `eyesore.demo` was previously named `matoko.demo`; the old content is
   frozen in its `legacy/v0.1.3/` folder.
+- `neo.demo` is the day-5 LibGDX project (`CoinQuest`).
 - Project repositories are the source of truth.
