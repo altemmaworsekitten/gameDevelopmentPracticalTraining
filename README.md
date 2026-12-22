@@ -11,7 +11,7 @@
 | **timmy.demo** | Godot 4.8 (.NET, C#) | 2D-проект подземелья: тайловая карта с физикой, враги, предметы, HUD и игровой цикл с меню. | [timmy.demo](https://github.com/altemmaworsekitten/timmy.demo) | код MIT · арт CC BY 4.0 |
 | **eyesore.demo** | Unreal Engine 5.8 (C++, Paper2D) | Киберпанк-экшен в метро: анимированное меню, три волны врагов, катана, рывок и финальная сцена. | [eyesore.demo](https://github.com/altemmaworsekitten/eyesore.demo) | код MIT · арт CC BY 4.0 |
 | **neo.demo** | LibGDX 1.14 (Kotlin, JVM) | Кроссплатформенный 2D-платформер: физика Box2D, атлас TexturePacker, HUD на Scene2D, готовый JAR и пакеты Construo. | [neo.demo](https://github.com/altemmaworsekitten/neo.demo) | код MIT · арт CC BY 4.0 |
-| **roblox.demo** | Roblox (Luau) | 3D-обби: leaderstats и DataStore, серверный сбор монет, HUD на ScreenGui, магазин рывка, два цветовых блока через RemoteEvents, NPC с Pathfinding и таймер раунда 120 с. | [roblox.demo](https://github.com/altemmaworsekitten/roblox.demo) | — |
+| **roblox.demo** | Roblox (Luau) | 3D-обби: leaderstats и DataStore, серверный сбор монет, HUD на ScreenGui, магазин рывка, два цветовых блока через RemoteEvents, NPC с Pathfinding и таймер раунда 120 с. | [roblox.demo](https://github.com/altemmaworsekitten/roblox.demo) | код MIT · контент Roblox |
 
 ## Рефлексии
 
