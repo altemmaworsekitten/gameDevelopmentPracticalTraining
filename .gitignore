@@ -1,0 +1,10 @@
+# Editors and logs
+.idea/
+.vscode/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Obsidian workspace
+.obsidian/workspace*.json
